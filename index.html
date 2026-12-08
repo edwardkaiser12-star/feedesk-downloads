@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7ff">
+  <meta name="description" content="Download FeeDesk for Windows. Choose a portable copy or the desktop installer for offline school fee management.">
+  <title>Download FeeDesk for Windows</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font: 16px/1.55 "Segoe UI", system-ui, sans-serif;
+      --ink:#211e39; --muted:#5e5b75; --purple:#624be0; --deep:#34276f;
+      --line:#e8e3f4; --paper:#fff; --tint:#f8f7ff; --container:1100px;
+    }
+    *, *::before, *::after { box-sizing:border-box }
+    body { margin:0; color:var(--ink); background:var(--paper) }
+    a { color:inherit; text-decoration:none }
+    [hidden] { display:none !important }
+    :focus-visible { outline:3px solid #8b70ff; outline-offset:4px }
+    .wrap { width:min(var(--container),calc(100% - 64px)); margin-inline:auto }
+    .skip { position:absolute; z-index:2; top:12px; left:12px; background:white; padding:12px; transform:translateY(-200%) }
+    .skip:focus { transform:none }
+    .top { background:#fff; border-bottom:1px solid var(--line) }
+    .nav { display:flex; min-height:70px; align-items:center; justify-content:space-between; gap:24px }
+    .brand { display:flex; align-items:center; gap:10px; letter-spacing:-.035em; font-weight:750; font-size:21px }
+    .brand svg { width:37px; height:37px }
+    .nav-links { display:flex; align-items:center; gap:26px; color:var(--muted); font-size:14px; font-weight:600 }
+    .nav-links a:hover, .footer a:hover { color:var(--purple); text-decoration:underline }
+    .nav-links .web { color:var(--deep); padding:9px 14px; border:1px solid var(--line); border-radius:9px }
+    .hero { background:radial-gradient(ellipse at 88% 17%,#ebe5ff 0,transparent 48%),var(--tint); padding:65px 0 69px; border-bottom:1px solid var(--line) }
+    .hero-grid { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:44px }
+    h1, h2, h3, p { margin:0 }
+    h1,h2,h3 { line-height:1.13; letter-spacing:-.042em }
+    .eyebrow { font-size:13px; font-weight:750; color:var(--deep); margin-bottom:14px; letter-spacing:.035em }
+    h1 { font-size:clamp(45px,6vw,74px); }
+    .hero p.summary { max-width:36ch; color:var(--muted); font-size:19px; margin-top:19px }
+    .actions { display:flex; align-items:center; flex-wrap:wrap; gap:12px; margin-top:24px }
+    .btn { min-height:47px; justify-content:center; border-radius:9px; display:inline-flex; align-items:center; gap:8px; padding:9px 15px; font-size:14px; font-weight:700; border:1px solid transparent }
+    .btn svg { width:18px; height:18px; flex:none }
+    .btn.primary { background:var(--purple); box-shadow:0 3px 10px #6142e221; color:white }
+    .btn.primary:hover { background:#503bc6 }
+    .btn.secondary { background:white; border-color:#ded7ee; color:var(--deep) }
+    .btn.secondary:hover { background:#f2edff; border-color:#c2b2f4 }
+    .meta { margin-top:13px; color:var(--muted); font-size:13px }
+    .preview-frame { margin:0; background:linear-gradient(145deg,#503c9a,#342668); border:1px solid #504083; border-radius:20px; padding:30px 20px 22px; box-shadow:0 20px 39px #3427681e }
+    .preview { display:grid; grid-template-columns:97px 1fr; background:white; border-radius:11px; overflow:hidden; min-height:280px; box-shadow:0 18px 30px #24164a48 }
+    .pv-rail { background:#fcfbfe; border-right:1px solid #eeebf6; padding:14px 8px; font-size:10px; color:#635e77 }
+    .pv-logo { display:block; font-size:14px; padding:2px 6px; margin-bottom:24px; color:var(--ink); letter-spacing:-.04em }
+    .pv-item { display:block; padding:5px 6px; margin:3px 0; border-radius:5px }
+    .pv-item.active { background:#efebff; color:#5440c5; font-weight:700 }
+    .pv-main { background:#f8f7fc; padding:14px 12px }
+    .pv-head { display:flex; justify-content:space-between; gap:5px; align-items:center; font-size:15px; font-weight:750; letter-spacing:-.025em }
+    .pv-btn { color:#fff; background:var(--purple); font-size:9px; font-weight:700; border-radius:4px; padding:5px 7px; white-space:nowrap }
+    .pv-alert { background:#ffedef; color:#a1424e; padding:7px 8px; border-radius:6px; margin:12px 0 9px; font-size:10px; font-weight:650 }
+    .pv-stats { display:grid; grid-template-columns:1fr 1fr; gap:7px }
+    .pv-card { padding:7px 8px; background:white; border:1px solid #eeebf5; border-radius:6px; min-width:0 }
+    .pv-card small { color:#6b6580; display:block; font-size:9px }
+    .pv-card b { font-size:14px; display:block; white-space:nowrap; letter-spacing:-.04em }
+    .pv-chart { display:flex; align-items:center; gap:13px; padding:8px; margin-top:9px; background:white; border:1px solid #eeebf5; border-radius:6px }
+    .ring { background:conic-gradient(#7657eb 70%,#eae3ff 0); width:59px; aspect-ratio:1; flex:none; border-radius:50%; display:grid; place-items:center; }
+    .ring b { width:45px; aspect-ratio:1; border-radius:50%; background:#fff; display:grid; place-items:center; font-size:12px }
+    .pv-chart strong { display:block; font-size:11px }
+    .pv-chart small { display:block; color:#645e79; font-size:9px }
+    .caption { color:#ede7ff; margin-top:11px; font-size:12px; }
+    section.downloads, section.setup { padding:57px 0; }
+    h2 { font-size:clamp(31px,4.5vw,45px) }
+    .section-lead { color:var(--muted); margin-top:9px }
+    .download-grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin:24px 0 15px }
+    .download-card { border:1px solid var(--line); border-radius:14px; padding:23px; background:white; display:flex; flex-direction:column; align-items:flex-start }
+    .download-card.featured { background:#faf8ff; border-color:#d9cdfa }
+    .download-card h3 { font-size:24px }
+    .download-card p { color:var(--muted); margin:8px 0 17px; max-width:40ch }
+    .download-card .btn { margin-top:auto }
+    .sha { margin-top:13px; color:var(--muted); font-size:13px; max-width:100% }
+    .sha summary { cursor:pointer; color:var(--deep) }
+    .sha code { display:block; overflow-wrap:anywhere; margin-top:7px; }
+    .download-notes { display:flex; flex-wrap:wrap; align-items:center; gap:10px 20px; color:var(--muted); font-size:13px }
+    .download-notes a { color:var(--deep); text-decoration:underline }
+    .setup { background:#f8f7ff; border-block:1px solid var(--line) }
+    .setup-grid { display:grid; grid-template-columns:.7fr 1.3fr; gap:35px; align-items:start }
+    .steps { display:grid; gap:12px }
+    .step { padding:13px 15px; background:white; border:1px solid var(--line); border-radius:10px }
+    .step h3 { font-size:16px; letter-spacing:-.015em; margin-bottom:5px }
+    .step p { color:var(--muted); font-size:14px }
+    .footer { padding:22px 0; font-size:13px; color:var(--muted) }
+    .footer .wrap { display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap }
+    @media (max-width:850px) {
+      .wrap { width:calc(100% - 40px) }
+      .hero-grid { gap:21px }
+      .preview-frame { padding:16px 11px 12px }
+      .preview { grid-template-columns:74px 1fr }
+      .pv-rail { padding-inline:5px }
+    }
+    @media (max-width:650px) {
+      .wrap { width:calc(100% - 32px) }
+      .nav { min-height:61px }
+      .nav-links { gap:12px }
+      .nav-links .setup-link { display:none }
+      .nav-links .web { padding:7px 9px }
+      .hero { padding:41px 0 37px }
+      .hero-grid,.download-grid,.setup-grid { grid-template-columns:1fr }
+      .hero-grid { gap:28px }
+      .hero p.summary { font-size:17px }
+      .preview { grid-template-columns:86px 1fr; min-height:241px }
+      .setup-grid { gap:19px }
+      section.downloads,section.setup { padding-block:39px }
+    }
+    @media (prefers-reduced-motion: no-preference) { html { scroll-behavior:smooth } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <nav class="wrap nav" aria-label="Main">
+      <a class="brand" href="./">
+        <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#6c5ce7"/><path d="m8.5 17 11.5-5 11.5 5L20 22z M13 19.4V25c3.8 3.8 10.2 3.8 14 0v-5.6 M31.5 17v7" fill="none" stroke="white" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        FeeDesk
+      </a>
+      <div class="nav-links">
+        <a href="#downloads">Downloads</a>
+        <a href="#setup" class="setup-link">Setup</a>
+        <a href="https://feedesk-school-fees.outstandingoffer17.chatgpt.site/" class="web">Open web app</a>
+      </div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">FeeDesk for Windows</p>
+          <h1>School fees,<br>at a glance.</h1>
+          <p class="summary">Track balances, record payments, and import Excel on your Windows PC. Work offline and sync through a shared folder when you’re ready.</p>
+          <div class="actions">
+            <a href="../feedesk-desktop/release/FeeDesk-Portable-x64.exe" download data-download="FeeDesk-Portable-x64.exe" class="btn primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M4 17v3h16v-3"/></svg>
+              Download portable
+            </a>
+            <a href="#downloads" class="btn secondary">Compare downloads</a>
+          </div>
+          <p class="meta">Version 1.0.1 · Windows 10 and 11 · 64-bit</p>
+        </div>
+        <figure class="preview-frame">
+          <div class="preview" aria-hidden="true">
+            <div class="pv-rail"><b class="pv-logo">FeeDesk</b><span class="pv-item active">Dashboard</span><span class="pv-item">Students</span><span class="pv-item">Payments</span><span class="pv-item">Reports</span></div>
+            <div class="pv-main">
+              <div class="pv-head">Fee Dashboard <span class="pv-btn">Record payment</span></div>
+              <div class="pv-alert">8 students have overdue fees</div>
+              <div class="pv-stats">
+                <div class="pv-card"><small>Outstanding</small><b>SAR 2,052.28</b></div>
+                <div class="pv-card"><small>Collected</small><b>SAR 4,739.45</b></div>
+              </div>
+              <div class="pv-chart"><span class="ring"><b>70%</b></span><div><strong>Collection overview</strong><small>Collected vs. remaining fees</small></div></div>
+            </div>
+          </div>
+          <figcaption class="caption">Fee dashboard preview with sample records</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="downloads wrap" id="downloads" aria-labelledby="downloads-title">
+      <h2 id="downloads-title">Choose your download</h2>
+      <p class="section-lead">Both editions include offline fee tracking, Excel import, and optional cloud sync.</p>
+      <div class="download-grid">
+        <article class="download-card featured">
+          <h3>Portable edition</h3>
+          <p>Run FeeDesk from a writable folder or USB drive. Your encrypted workspace stays beside the executable in <strong>FeeDesk-Data</strong>.</p>
+          <a class="btn primary" href="../feedesk-desktop/release/FeeDesk-Portable-x64.exe" download data-download="FeeDesk-Portable-x64.exe">Download portable</a>
+          <details class="sha"><summary>Portable SHA-256 checksum</summary><code>D6BE0031D1FE196542C747EED7D02F7511515BC7F4CE444C0EE4D7361E545F74</code></details>
+        </article>
+        <article class="download-card">
+          <h3>Windows installer</h3>
+          <p>Install FeeDesk for regular use on one PC, with a Start menu shortcut and support for opening invitation links.</p>
+          <a class="btn secondary" href="../feedesk-desktop/release/FeeDesk-Setup-x64.exe" download data-download="FeeDesk-Setup-x64.exe">Download installer</a>
+          <details class="sha"><summary>Installer SHA-256 checksum</summary><code>857C372DCC3FAEA31523F34731C8E6AA4DE8853EDFB23248FD79D2737F047C03</code></details>
+        </article>
+      </div>
+      <div class="download-notes"><span>Both Windows executables are unsigned.</span><a id="github-release" hidden>View GitHub release</a></div>
+    </section>
+    <section class="setup" id="setup" aria-labelledby="setup-title">
+      <div class="wrap setup-grid">
+        <div><h2 id="setup-title">Get started</h2><p class="section-lead">From first launch to your first fee record.</p></div>
+        <div class="steps">
+          <article class="step"><h3>Open FeeDesk</h3><p>Run the portable file from a writable folder or launch the installed app from the Start menu.</p></article>
+          <article class="step"><h3>Set up your workspace</h3><p>Create a local owner account. Use <strong>Students → Import Excel</strong> to load a workbook.</p></article>
+          <article class="step"><h3>Sync or move your records</h3><p>Choose a shared cloud folder under <strong>Admin profile → Cloud sync</strong>. To move a portable workspace, close FeeDesk and keep its data folder with the executable.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="wrap"><span>FeeDesk · School fee management</span><a href="https://feedesk-school-fees.outstandingoffer17.chatgpt.site/">Open the web edition</a></div></footer>
+  <script>
+    const githubProject = location.hostname.match(/^([a-z0-9-]+).github.io$/i);
+    if (githubProject) {
+      const owner = githubProject[1];
+      const project = location.pathname.split("/").filter(Boolean)[0] || owner + ".github.io";
+      if (/^[a-z0-9_.-]+$/i.test(project)) {
+        const root = "https://github.com/" + owner + "/" + project + "/releases/";
+        for (const link of document.querySelectorAll("[data-download]")) {
+          link.href = root + "download/v1.0.1/" + link.dataset.download;
+          link.removeAttribute("download");
+        }
+        const release = document.querySelector("#github-release");
+        release.href = root + "tag/v1.0.1";
+        release.hidden = false;
+      }
+    }
+  </script>
+</body>
+</html>
